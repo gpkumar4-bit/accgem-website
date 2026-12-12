@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>ACCGEM Accounting Services</title>
+    <title>AccGem Business Services</title>
     <style>
         body{
             font-family: Arial, sans-serif;
