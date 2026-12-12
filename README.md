@@ -24,7 +24,7 @@
 <body>
 
 <div class="hero">
-    <h1>ACCGEM Accounting Services</h1>
+    <h1>AccGem Business Services</h1>
     <p>Accounting, GST, Tax & Compliance Solutions</p>
 </div>
 
